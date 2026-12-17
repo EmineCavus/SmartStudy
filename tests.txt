@@ -1,0 +1,14 @@
+test_absent (test_engine.Study.test_absent) ... ok
+test_full (test_engine.Study.test_full) ... ok
+test_lookup (test_engine.Study.test_lookup) ... ok
+test_missing (test_engine.Study.test_missing) ... ok
+test_options (test_engine.Study.test_options) ... ok
+test_pdf (test_engine.Study.test_pdf) ... ok
+test_retry (test_engine.Study.test_retry) ... ok
+test_router (test_engine.Study.test_router) ... ok
+test_short (test_engine.Study.test_short) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.022s
+
+OK
